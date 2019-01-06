@@ -29,4 +29,4 @@ There are different objects in Dynamics NAV
 * Pages
 * Query
 
-`XagoRent consist of xx modified and xx new objects in the number series 50000..99999.`
+XagoRent consist of xx modified and xx new objects in the number series 50000..99999.
